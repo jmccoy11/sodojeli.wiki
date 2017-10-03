@@ -1,13 +1,10 @@
-go back to the [Table of Contents](/Sodo-Jeli-Wiki-Landing-Page#contents)
-go back to [Team Dynamics](/Team-Dynamics)
+# **Drucker Exercise**
 
-#**Drucker Exercise**
-
-##**Summary**
+## **Summary**
 This page outlines the team's Drucker Exercise.
 
 
-##**Top Three Strengths**
+## **Top Three Strengths**
 
 Jeff
 1. Front-End Work
@@ -29,7 +26,7 @@ Lizzie
 2.  Organization
 3.  JavaScript/Front-end
 
-##**How do you perform?**
+## **How do you perform?**
 
 Jeff
 1. needs clean code
@@ -51,7 +48,7 @@ Lizzie
 2.  List maker
 3.  Divide and conquer tasks
 
-##**Values**
+## **Values**
 
 Jeff
 1. ask for help
@@ -73,7 +70,7 @@ Lizzie
 2.  Communication
 3.  Supportive/Encouraging environment
 
-##**Contributions and results you bring to the team**
+## **Contributions and results you bring to the team**
 
 Jeff
 1. Clean UI
