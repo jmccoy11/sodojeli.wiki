@@ -19,12 +19,15 @@ The content in this Wiki is editable by Administrators.
 <a href="https://github.com/jmccoy11/sodojeli/wiki/Files-and-Links">Files and Links</a>
 
 ## **Technologies**
-The technologies used in this project are currently as follows. The links to these technologies and their respective licenses can be found in the [Files and Links](/Files-and-Links)
+The technologies used in this project are currently as follows. The links to these technologies and their respective licenses can be found in the <a href="https://github.com/jmccoy11/sodojeli/wiki/Files-and-Links">Files and Links</a>
 
 - Eclipse
 - Java 8 Platform Standard Edition - ver 1.8.0_144
 - Slick2d
 - Lightweight Java Gaming Library (LWJGL)
+- Inkscape
+- GIMP
+- GrapicsGale
 - HTML5/CSS3
 - JavaScript
 - PHP
