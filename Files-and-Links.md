@@ -12,6 +12,7 @@ USB Bracelet App Project Guidelines: USB Bracelet App Project Guidelines.png
 <a href="https://drive.google.com/drive/folders/0B2961LkjiSFnN1NjeWg4MExkQWc?usp=sharing">Sodo Jeli GoogleDoc Folder</a> <br />
 <a href="https://docs.google.com/document/d/16bYG8JvzOmFMUchTm40GmaOxfGpkIDgkBsxBpYOnRT8/edit?usp=sharing">Questions for the Product Owner</a> <br />
 <a href="https://docs.google.com/presentation/d/1_fT0hqm_U9YhW2nwVJY-gZ18W-TJ0ph4iabMxHo8bCw/edit?usp=sharing">Inception Deck</a> <br />
+<a href="https://jonnathon.visualstudio.com/Sodo%20Jeli%20Snap%20Back%20To%20School/Sodo%20Jeli%20Snap%20Back%20To%20School%20Team">Sodo Jeli VSTS</a>
 
 ## **Technology Links and Licenses**
 <a href="http://www.eclipse.org/downloads/packages/all">Eclipse</a> <br />
