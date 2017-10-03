@@ -14,7 +14,7 @@ Product Owner availability <i>(phone, office hours, attendance in Daily Scrum)</
 Capacity plan for initial Sprint(s)
 
 ## **Team Values**
-<span style="color: red;">**HAVE FUN!!**</span>
-Be honest
-Commitment to communication
-Monday-Friday Stand-ups
+- HAVE FUN!!
+- Be honest
+- Commitment to communication
+- Monday-Friday Stand-ups
