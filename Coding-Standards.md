@@ -10,7 +10,7 @@
 - <a href="#javascript">Javascript</a>
 - <a href="#php">PHP</a>
 
-## ** **<span id="css">CSS</span>** **
+## **<span id="css">CSS</span>**
 go back to <a href="#links">Links</a>
 <br />
 
@@ -18,7 +18,7 @@ _content here..._
 
 <br />
 
-## ** **<span id="html">HTML</span>** **
+## **<span id="html">HTML</span>**
 go back to <a href="#links">Links</a>
 <br />
 
@@ -26,7 +26,7 @@ _content here..._
 
 <br />
 
-## ** **<span id="java">Java</span>** **
+## **<span id="java">Java</span>**
 go back to <a href="#links">Links</a>
 <br />
 
@@ -93,7 +93,7 @@ _content here..._
 
 <br />
 
-## ** **<span id="php">PHP</span>** **
+## **<span id="php">PHP</span>**
 go back to <a href="#links">Links</a>
 <br />
 
