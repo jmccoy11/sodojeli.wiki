@@ -1,4 +1,4 @@
-[Landing Page](/home)<br />
+[Landing Page](/jmccoy11/sodojeli.wiki.git)<br />
 Team Dynamics<br />
 &emsp; a. <br />
 &emsp; b. <br />
