@@ -1,5 +1,5 @@
-go back to the [Table of Contents](/Sodo-Jeli-Wiki-Landing-Page#contents)
-go back to [Team Dynamics](/Team-Dynamics)
+go back to the <a href="https://github.com/jmccoy11/sodojeli/wiki#contents"><strong>Table of Contents</strong></a><br />
+go back to <a href="https://github.com/jmccoy11/sodojeli/wiki/Team-Dynamics">Team Dynamics</a><br />
 
 #** **Coding Standards** **
 
