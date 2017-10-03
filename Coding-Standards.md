@@ -85,7 +85,7 @@ _Comments_
   `String trueFalseStatment  = (a < b) ? "The statement is TRUE." : "The statement is FALSE."; //This statement checks if a is less than b and sets trueFalseStatment to say if the statement is true or false`
   <br />
 
-## ** **<span id="javascript">Javascript</span>** **
+## **<span id="javascript">Javascript</span>**
 go back to <a href="#links">Links</a>
 <br />
 
