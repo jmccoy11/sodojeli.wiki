@@ -34,22 +34,22 @@ _Classes_
 
 - Classes need to have a curly brace on the next line
   
-  Example:
-  `public NewClass`
-  `{`
-   &emsp;`...class lines of code...`
-  `}`
+  Example:<br />
+  `public NewClass`<br />
+  `{`<br />
+   &emsp;`...class lines of code...`<br />
+  `}`<br />
 <br />
 
 _Methods_
 
 - Methods need to have a curly brace on the next line (subject to change if the team wants the change)
   
-  Example:
-  `public static void main(String[] args)`
-  `{`
-  &emsp; `...method lines of code...`
-  `}`
+  Example:<br />
+  `public static void main(String[] args)`<br />
+  `{`<br />
+  &emsp; `...method lines of code...`<br />
+  `}`<br />
 <br />
 
 _Variables_
@@ -66,23 +66,23 @@ _Naming Conventions_
 _Comments_
 - JavaDoc/CodeBlock the purpose for the method in the first section and a second section should cover what/why the parameter variables and return values are and what they are used for.
   
-  Example:
-  `/*`
-  &emsp;` * Entry point for the program.`
-  &emsp;` * `
-  &emsp;` * @param args - String array of command line arguments.`
-  &emsp;` */`
-  `public static void main(String[] args)`
-  `{`
-  &emsp; `...method lines of code...`
-  `}`
+  Example:<br />
+  `/*`<br />
+  &emsp;` * Entry point for the program.`<br />
+  &emsp;` * `<br />
+  &emsp;` * @param args - String array of command line arguments.`<br />
+  &emsp;` */`<br />
+  `public static void main(String[] args)`<br />
+  `{`<br />
+  &emsp; `...method lines of code...`<br />
+  `}`<br />
   <br />
 - Inline comments should provide direction as to what the line of code is intended to accomplish if it is not apparently clear
   
-  Example:
-  `int a = 1;`
-  `int b = 2;`
-  `String trueFalseStatment  = (a < b) ? "The statement is TRUE." : "The statement is FALSE."; //This statement checks if a is less than b and sets trueFalseStatment to say if the statement is true or false`
+  Example:<br />
+  `int a = 1;`<br />
+  `int b = 2;`<br />
+  `String trueFalseStatment  = (a < b) ? "The statement is TRUE." : "The statement is FALSE."; //This statement checks if a is less than b and sets trueFalseStatment to say if the statement is true or false`<br />
   <br />
 
 ## **<span id="javascript">Javascript</span>**
@@ -117,10 +117,10 @@ _Variables_
 _Conditional Statements_
 - The curly brace should go on the same line as the if, else-if, else, for, while, etc line.
 
-  Example:
-  `if(a > b) {`
-  &emsp; `...conditional code here...`
-  `}`
+  Example:<br />
+  `if(a > b) {`<br />
+  &emsp; `...conditional code here...`<br />
+  `}`<br />
 
 <br />
 
