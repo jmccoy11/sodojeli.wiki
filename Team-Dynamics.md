@@ -7,7 +7,7 @@ This page serves as a landing page to link the sub-pages that pertain to the set
 
 ##**Links**
 
-- [Coding Standards](/Team-Dynamics/Coding-Standards)
-- [Definition of Done](/Team-Dynamics/Definition-of-Done)
-- [Drucker Exercise](/Team-Dynamics/Drucker-Exercise)
-- [Working Agreement](/Team-Dynamics/Working-Agreement)
+- <a href="https://github.com/jmccoy11/sodojeli/wiki/Coding-Standards">Coding Standards</a><br />
+- <a href="https://github.com/jmccoy11/sodojeli/wiki/Definition-of-Done">Definition of Done</a><br />
+- <a href="https://github.com/jmccoy11/sodojeli/wiki/Drucker-Exercise">Drucker Exercise</a><br />
+- <a href="https://github.com/jmccoy11/sodojeli/wiki/Working-Agreement">Working Agreement</a><br />
