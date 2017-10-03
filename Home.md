@@ -1,7 +1,7 @@
 # ** **WELCOME TO THE <span style="color: blue">S</span><span style="color: #12f20e">O</span><span style="color: blue">D</span><span style="color: #12f20e">O</span> <span style="color: blue">J</span><span style="color: #12f20e">E</span><span style="color: blue">L</span><span style="color: #12f20e">I</span> WIKI** **
 
 ## **Summary**
-Sodo Jeli is working in collaboration with WGU Washington who need a program to allow students to gain confidence to go back to school. The USB Bracelet App Project, tentatively renamed the Snap Back To School Project, is an interactive gaming-type application that showcases CBE education and the WGUWA experience that has a series of questions and levels with conflict, goals, and quests that test an individual’s knowledge through means of competency methodologies. Unlike [primary competitive alternative] our project [statement of primary differentiation].
+Sodo Jeli is working in collaboration with WGU Washington who need a program to allow students to gain confidence to go back to school. The USB Bracelet App Project, tentatively renamed the Snap Back To School Project, is an interactive gaming-type application that showcases CBE education and the WGUWA experience that has a series of questions and levels with conflict, goals, and quests that test an individual’s knowledge through means of competency methodologies. Unlike traditional assessment tests our project provides an engaging, entertaining experience which helps the user to visualize the CBE process.
 
 This Wiki is to help team members and guests understand the scope and direction of the project. Please feel free to add pages as you feel is necessary.
 
