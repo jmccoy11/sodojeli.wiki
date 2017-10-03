@@ -10,7 +10,7 @@ The content in this Wiki is editable by Administrators.
 ** **Note for Administrators** ** The editor for these pages uses HTML and CSS in addition to the shorthand ** for bold, _ for italics, &dash; for bullets, and &lsquo; for code segments. Feel free to add `<span>` with styles if you desire. Using a `<style></style>` at the beginning of the page does work, I think, but I cannot get classes that I create in that `<style>` to be able to be used by `<span>, <h1>, <p>, etc.` So far I've only been successful in using inline styles.
 
 ## **<span id="contents">Table of Contents</span>**
-<a href="https://github.com/jmccoy11/sodojeli/wiki">Landing Page</a><br />
+<a href="https://github.com/jmccoy11/sodojeli/wiki">Wiki Home Page</a><br />
 <a href="https://github.com/jmccoy11/sodojeli/wiki/Team-Dynamics">Team Dynamics</a><br />
 &emsp; a. <a href="https://github.com/jmccoy11/sodojeli/wiki/Coding-Standards">Coding Standards</a><br />
 &emsp; b. <a href="https://github.com/jmccoy11/sodojeli/wiki/Definition-of-Done">Definition of Done</a><br />
