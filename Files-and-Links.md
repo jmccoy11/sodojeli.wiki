@@ -1,7 +1,9 @@
 # ** **Sodo Jeli Files and Links** **
 
 ## **Summary**
-This page is intended to hold uploaded files and links for ease of access. **For security reasons, the Files and Links do not have actual links until the team decides how we want to upload files and links.**
+This page is intended to hold uploaded files and links for ease of access. 
+
+**For security reasons, the Files and Links do not have actual links until the team decides how we want to upload files and links.**
 
 ## **Files**
 USB Bracelet App Project Guidelines: USB Bracelet App Project Guidelines.png
