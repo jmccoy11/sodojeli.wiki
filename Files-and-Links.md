@@ -4,7 +4,7 @@
 This page is intended to hold uploaded files and links for ease of access.
 
 ## **Files**
-USB Bracelet App Project Guidelines: [USB Bracelet App Project Guidelines.png](.attachments/USB-Bracelet-App-Project-Guidelines-ea8f7aed-67f2-429d-93ff-5cc87bdae3ae.png)
+USB Bracelet App Project Guidelines: **Link Currently Broken until team decides on file hosting site** USB Bracelet App Project Guidelines.png
 
 ## **Links**
 <a href="https://drive.google.com/drive/folders/0B2961LkjiSFnN1NjeWg4MExkQWc?usp=sharing">Sodo Jeli GoogleDoc Folder</a> <br />
