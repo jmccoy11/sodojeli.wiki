@@ -9,9 +9,9 @@ This page is intended to hold uploaded files and links for ease of access.
 USB Bracelet App Project Guidelines: USB Bracelet App Project Guidelines.png
 
 ## **Links**
-<a href="">Sodo Jeli GoogleDoc Folder</a> <br />
-<a href="">Questions for the Product Owner</a> <br />
-<a href="">Inception Deck</a> <br />
+<a href="https://drive.google.com/drive/folders/0B2961LkjiSFnN1NjeWg4MExkQWc?usp=sharing">Sodo Jeli GoogleDoc Folder</a> <br />
+<a href="https://docs.google.com/document/d/16bYG8JvzOmFMUchTm40GmaOxfGpkIDgkBsxBpYOnRT8/edit?usp=sharing">Questions for the Product Owner</a> <br />
+<a href="https://docs.google.com/presentation/d/1_fT0hqm_U9YhW2nwVJY-gZ18W-TJ0ph4iabMxHo8bCw/edit?usp=sharing">Inception Deck</a> <br />
 
 ## **Technology Links and Licenses**
 <a href="http://www.eclipse.org/downloads/packages/all">Eclipse</a> <br />
