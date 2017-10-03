@@ -1,16 +1,16 @@
-#** **Coding Standards** **
+# ** **Coding Standards** **
 
-##**Summary**
+## **Summary**
   This page serves as a place for the team to collaborate on the standards we would like each team member to implement in the creation of CSS, HTML, Java, Javascript, and PHP code.
 
-##**<span id="links">Links</span>**
+## **<span id="links">Links</span>**
 - <a href="#css">CSS</a>
 - <a href="#html">HTML</a>
 - <a href="#java">Java</a>
 - <a href="#javascript">Javascript</a>
 - <a href="#php">PHP</a>
 
-##** **<span id="css">CSS</span>** **
+## ** **<span id="css">CSS</span>** **
 go back to <a href="#links">Links</a>
 <br />
 
@@ -18,7 +18,7 @@ _content here..._
 
 <br />
 
-##** **<span id="html">HTML</span>** **
+## ** **<span id="html">HTML</span>** **
 go back to <a href="#links">Links</a>
 <br />
 
@@ -26,7 +26,7 @@ _content here..._
 
 <br />
 
-##** **<span id="java">Java</span>** **
+## ** **<span id="java">Java</span>** **
 go back to <a href="#links">Links</a>
 <br />
 
@@ -85,7 +85,7 @@ _Comments_
   `String trueFalseStatment  = (a < b) ? "The statement is TRUE." : "The statement is FALSE."; //This statement checks if a is less than b and sets trueFalseStatment to say if the statement is true or false`
   <br />
 
-##** **<span id="javascript">Javascript</span>** **
+## ** **<span id="javascript">Javascript</span>** **
 go back to <a href="#links">Links</a>
 <br />
 
@@ -93,7 +93,7 @@ _content here..._
 
 <br />
 
-##** **<span id="php">PHP</span>** **
+## ** **<span id="php">PHP</span>** **
 go back to <a href="#links">Links</a>
 <br />
 
