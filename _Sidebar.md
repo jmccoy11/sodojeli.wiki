@@ -1,7 +1,7 @@
-[Landing Page](/jmccoy11/sodojeli.wiki.git)<br />
-Team Dynamics<br />
-&emsp; a. <br />
-&emsp; b. <br />
-&emsp; c. <br />
-&emsp; d. <br />
-Files and Links
+<a href="https://github.com/jmccoy11/sodojeli.wiki.git">Landing Page</a><br />
+<a href="">Team Dynamics</a><br />
+&emsp; a. <a href="">Coding Standards</a><br />
+&emsp; b. <a href="">Definition of Done</a><br />
+&emsp; c. <a href="">Drucker Exercise</a><br />
+&emsp; d. <a href="">Working Agreement</a><br />
+<a href="">Files and Links</a>
