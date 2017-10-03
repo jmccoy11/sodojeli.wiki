@@ -1,4 +1,4 @@
-go back to the <a href="https://github.com/jmccoy11/sodojeli/wiki#tableofcontents"><strong>Table Of Contents</strong></a><br />
+go back to the <a href="https://github.com/jmccoy11/sodojeli/wiki#contents"><strong>Table Of Contents</strong></a><br />
 
 # ** **Sodo Jeli Team Dynamics** **
 
