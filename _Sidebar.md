@@ -1,4 +1,4 @@
-Landing Page<br />
+[Landing Page](/home)<br />
 Team Dynamics<br />
 &emsp; a. <br />
 &emsp; b. <br />
