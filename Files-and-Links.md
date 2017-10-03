@@ -1,19 +1,17 @@
-go back to the [Table of Contents](/Sodo-Jeli-Wiki-Landing-Page#contents)
+# ** **Sodo Jeli Files and Links** **
 
-#** **Sodo Jeli Files and Links** **
-
-##**Summary**
+## **Summary**
 This page is intended to hold uploaded files and links for ease of access.
 
-##**Files**
+## **Files**
 USB Bracelet App Project Guidelines: [USB Bracelet App Project Guidelines.png](.attachments/USB-Bracelet-App-Project-Guidelines-ea8f7aed-67f2-429d-93ff-5cc87bdae3ae.png)
 
-##**Links**
+## **Links**
 <a href="https://drive.google.com/drive/folders/0B2961LkjiSFnN1NjeWg4MExkQWc?usp=sharing">Sodo Jeli GoogleDoc Folder</a>
 <a href="https://docs.google.com/document/d/16bYG8JvzOmFMUchTm40GmaOxfGpkIDgkBsxBpYOnRT8/edit?usp=sharing">Questions for the Product Owner</a>
 <a href="https://docs.google.com/presentation/d/1_fT0hqm_U9YhW2nwVJY-gZ18W-TJ0ph4iabMxHo8bCw/edit?usp=sharing">Inception Deck</a>
 
-##**Technology Links and Licenses**
+## **Technology Links and Licenses**
 <a href="http://www.eclipse.org/downloads/packages/all">Eclipse</a>
 <a href="http://www.oracle.com/technetwork/java/javase/documentation/jdk8-doc-downloads-2133158.html">Java 8 Platform Standard Edition 8 - ver 1.8.0_144</a>
 <a href="http://slick.ninjacave.com/">Slick2d</a>
