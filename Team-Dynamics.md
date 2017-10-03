@@ -1,11 +1,11 @@
 go back to the [Table of Contents](/Sodo-Jeli-Wiki-Landing-Page#contents)
 
-#** **Sodo Jeli Team Dynamics** **
+# ** **Sodo Jeli Team Dynamics** **
 
-##**Summary**
+## **Summary**
 This page serves as a landing page to link the sub-pages that pertain to the setup and maintenance of the team's values, principles, and etiquette.
 
-##**Links**
+## **Links**
 
 - <a href="https://github.com/jmccoy11/sodojeli/wiki/Coding-Standards">Coding Standards</a><br />
 - <a href="https://github.com/jmccoy11/sodojeli/wiki/Definition-of-Done">Definition of Done</a><br />
