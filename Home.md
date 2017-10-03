@@ -10,12 +10,13 @@ The content in this Wiki is editable by Administrators.
 ** **Note for Administrators** ** The editor for these pages uses HTML and CSS in addition to the shorthand ** for bold, _ for italics, &dash; for bullets, and &lsquo; for code segments. Feel free to add `<span>` with styles if you desire. Using a `<style></style>` at the beginning of the page does work, I think, but I cannot get classes that I create in that `<style>` to be able to be used by `<span>, <h1>, <p>, etc.` So far I've only been successful in using inline styles.
 
 ## **<span id="contents">Table of Contents</span>**
-1. [Team Dynamics](/Team-Dynamics)<br />
-&emsp; a. [Coding Standards](/Team-Dynamics/Coding-Standards)<br />
-&emsp; b. [Definition of Done](/Team-Dynamics/Definition-of-Done)<br />
-&emsp; c. [Drucker Exercise](/Team-Dynamics/Drucker-Exercise)<br />
-&emsp; d. [Working Agreement](/Team-Dynamics/Working-Agreement)<br />
-2. [Files and Links](/Files-and-Links)<br />
+<a href="https://github.com/jmccoy11/sodojeli/wiki">Landing Page</a><br />
+<a href="https://github.com/jmccoy11/sodojeli/wiki/Team-Dynamics">Team Dynamics</a><br />
+&emsp; a. <a href="https://github.com/jmccoy11/sodojeli/wiki/Coding-Standards">Coding Standards</a><br />
+&emsp; b. <a href="https://github.com/jmccoy11/sodojeli/wiki/Definition-of-Done">Definition of Done</a><br />
+&emsp; c. <a href="https://github.com/jmccoy11/sodojeli/wiki/Drucker-Exercise">Drucker Exercise</a><br />
+&emsp; d. <a href="https://github.com/jmccoy11/sodojeli/wiki/Working-Agreement">Working Agreement</a><br />
+<a href="https://github.com/jmccoy11/sodojeli/wiki/Files-and-Links">Files and Links</a>
 
 ## **Technologies**
 The technologies used in this project are currently as follows. The links to these technologies and their respective licenses can be found in the [Files and Links](/Files-and-Links)
