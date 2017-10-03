@@ -1,5 +1,5 @@
 <a href="https://github.com/jmccoy11/sodojeli.wiki.git">Landing Page</a><br />
-<a href="">Team Dynamics</a><br />
+<a href="https://github.com/jmccoy11/sodojeli.wiki.git">Team Dynamics</a><br />
 &emsp; a. <a href="">Coding Standards</a><br />
 &emsp; b. <a href="">Definition of Done</a><br />
 &emsp; c. <a href="">Drucker Exercise</a><br />
